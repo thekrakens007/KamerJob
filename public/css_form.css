@@ -1,0 +1,46 @@
+form {
+    /* Ajouter des marges autour du formulaire */
+    margin: 0 auto;
+    max-width: 80%; /* Largeur maximale du formulaire */
+    padding: 1em;
+    /* Changer la couleur de fond du formulaire */
+    background-color: #f4f4f4;
+  }
+  
+  /* Styliser les étiquettes */
+  form label {
+    /* Afficher les étiquettes en ligne avec les champs de saisie */
+    display: inline-block;
+    /* Aligner les étiquettes avec les champs de saisie */
+    vertical-align: middle;
+    /* Ajouter de l'espace entre les étiquettes et les champs de saisie */
+    margin-right: 1em;
+  }
+  
+  /* Styliser les champs de saisie */
+  form input[type="text"],
+  form input[type="date"],
+  form textarea {
+    /* Faire en sorte que les champs de saisie occupent toute la largeur disponible */
+    width: 100%;
+    /* Ajouter des marges autour des champs de saisie */
+    margin-bottom: 1em;
+    /* Ajouter du padding à l'intérieur des champs de saisie */
+    padding: 0.5em;
+    /* Changer la couleur de fond des champs de saisie */
+    background-color: #fff;
+    /* Ajouter une bordure aux champs de saisie */
+    border: 1px solid #ddd;
+  }
+  
+  /* Styliser le bouton de soumission */
+  form button[type="submit"] {
+    /* Changer la couleur de fond du bouton */
+    background-color: #4CAF50;
+    /* Changer la couleur du texte du bouton */
+    color: white;
+    /* Ajouter du padding autour du texte du bouton */
+    padding: 0.5em 1em;
+    /* Arrondir les coins du bouton */
+    border-radius: 0.25em;
+  }
